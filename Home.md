@@ -96,6 +96,7 @@ Check the documentation or the tests for a better understanding on how to use it
 ## Documentation
 
 * [UserDefaults](https://github.com/buscarini/swift-valuestore/wiki/UserDefaults)
+* [Utilities](https://github.com/buscarini/swift-valuestore/wiki/Utilities)
 
 ## License
 
