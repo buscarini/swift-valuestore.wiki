@@ -9,8 +9,6 @@
 * [Documentation](#Documentation)
 * [License](#License)
 
-## Learn More
-
 ## Motivation
 
 UserDefaults are very useful and easy to use, however, they have many issues and shortcomings that are usually not discussed. You shouldn’t use them directly in your code if you want testability, type safety and to allow these values to be stored in different places.
