@@ -93,10 +93,12 @@ try await environment.userPreference1.save(storedPreference1)
 
 Check the documentation or the tests for a better understanding on how to use it, and all the utilities that come with ValueStore.
 
+## Documentation
 
+* [UserDefaults](https://github.com/buscarini/swift-valuestore/wiki/UserDefaults)
 
 ## License
 
-This library is released under the MIT license. See [LICENSE](LICENSE) for details.
+This library is released under the MIT license. See [LICENSE](https://github.com/buscarini/swift-valuestore/wiki/LICENSE) for details.
 
 [swift-valuestore-docs]: https://buscarini.github.io/swift-valuestore
